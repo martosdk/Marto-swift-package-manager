@@ -1,5 +1,8 @@
 //
 //  MartoSDK.h
+//  MartoSDK
+//
+//  Umbrella header for the MartoSDK framework.
 //
 
 #import <MartoSDK/CTADSDK.h>
