@@ -46,15 +46,15 @@
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		9XCASL6J3ZUfup5B8ll97M/fMyc=
+		1iTQLh0GxnezWK0JxcSW3Z3c1zg=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		kIz5B6F2+1YhYFFVRaZ8Tbd22Ws=
+		1sKfruRpcYiLMqlCbl/k07cmuOQ=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		RP3/wRgK5XJ6188PB946IpGCgOI=
+		dualzgQ0W77wHi4Bk6Mg+FL52wE=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		RP3/wRgK5XJ6188PB946IpGCgOI=
+		dualzgQ0W77wHi4Bk6Mg+FL52wE=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -202,33 +202,33 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			9XCASL6J3ZUfup5B8ll97M/fMyc=
+			1iTQLh0GxnezWK0JxcSW3Z3c1zg=
 			</data>
 			<key>hash2</key>
 			<data>
-			MXV3apxCfIJCgDSOaxQ2yg+YbKC4eQk5WM61kbuVNp4=
+			gZCJSl1mnfGsQm93UiTLcUH4/I736elz6Z1Z3qkQqd4=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			kIz5B6F2+1YhYFFVRaZ8Tbd22Ws=
+			1sKfruRpcYiLMqlCbl/k07cmuOQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			nAuSq2dJKjst62Yj2wUw3zAazyMFhFgrpyG1AFaJyxU=
+			kK7vOJ5pW4iljkpMmAPohpCq/lzAhlvkv6/BVk1lph0=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			RP3/wRgK5XJ6188PB946IpGCgOI=
+			dualzgQ0W77wHi4Bk6Mg+FL52wE=
 			</data>
 			<key>hash2</key>
 			<data>
-			+vi3YO8fNZS9UXGVHeLo5mT8ZWs/FRGrnGDGcA85N5M=
+			4wSF4pSWqd3fFTGg4IIlj+Dk7vcuq//kLYRr/8j83fg=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -279,11 +279,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			RP3/wRgK5XJ6188PB946IpGCgOI=
+			dualzgQ0W77wHi4Bk6Mg+FL52wE=
 			</data>
 			<key>hash2</key>
 			<data>
-			+vi3YO8fNZS9UXGVHeLo5mT8ZWs/FRGrnGDGcA85N5M=
+			4wSF4pSWqd3fFTGg4IIlj+Dk7vcuq//kLYRr/8j83fg=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
