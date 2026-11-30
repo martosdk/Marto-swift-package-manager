@@ -34,7 +34,7 @@
 		</data>
 		<key>Headers/MartoSDK-Swift.h</key>
 		<data>
-		g2A2Hjqob9gvc4pcRhHBWFEYALo=
+		B5heOhCBS9si7TCwK6rTiePw7EA=
 		</data>
 		<key>Headers/MartoSDK.h</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		XA/wlQS+UKB1kHz01rlo+Firfrw=
+		Jo+RrvMsHow3acrPHbpnMrO6xgg=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		QeiBn0SkT8AkSrhFntID08THLS0=
+		9XCASL6J3ZUfup5B8ll97M/fMyc=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		sxIvYeASCJ1S0mQ1Sv3HXoAypHo=
+		kIz5B6F2+1YhYFFVRaZ8Tbd22Ws=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -58,19 +58,19 @@
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		0xooE90Z7Y0ORKXkC7q0E/etA00=
+		VCi8O1iYmla1Whs3zFVQHdRi8vE=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		8MWTvuIwLwMq4/7LcLuGjNJBI7c=
+		2atllxW0/vrO1EUG5s9IXWI1uOU=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		0xooE90Z7Y0ORKXkC7q0E/etA00=
+		VCi8O1iYmla1Whs3zFVQHdRi8vE=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		alZUhuNmRzTyXLaH7kN48vQfh/M=
+		/e9fJJo/7E7w4rRKXPjPZRBXGbM=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -78,19 +78,19 @@
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		r5PzEg3qrAmk9nTjI1zWdenIkHo=
+		VyakDG7b/ViBCE83DPF1ozshbVU=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		reCZrrXlLPZ3Fvfy6wJoPLiImQ4=
+		AlULqaEIQOBOtTDGe3kvHpLF+vQ=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		r5PzEg3qrAmk9nTjI1zWdenIkHo=
+		VyakDG7b/ViBCE83DPF1ozshbVU=
 		</data>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		FHscfMIDEqHNvOn1V48MJLtdxpA=
+		z98zc8LqfhW7Wbm1xz57U4UWu7U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -180,11 +180,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			g2A2Hjqob9gvc4pcRhHBWFEYALo=
+			B5heOhCBS9si7TCwK6rTiePw7EA=
 			</data>
 			<key>hash2</key>
 			<data>
-			rCh79NCL+24J7f8DQl6myGlCbne6qKs6oNe90YmPT0w=
+			XQMh3mLBN9/dN+vb8aUcaqJFRbUNbIJUu/jmXjSAvSA=
 			</data>
 		</dict>
 		<key>Headers/MartoSDK.h</key>
@@ -202,22 +202,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QeiBn0SkT8AkSrhFntID08THLS0=
+			9XCASL6J3ZUfup5B8ll97M/fMyc=
 			</data>
 			<key>hash2</key>
 			<data>
-			LVlNBpt3pV6uSIs54DgcRxMGKpU2GbfoSk74LXHrWtA=
+			MXV3apxCfIJCgDSOaxQ2yg+YbKC4eQk5WM61kbuVNp4=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			sxIvYeASCJ1S0mQ1Sv3HXoAypHo=
+			kIz5B6F2+1YhYFFVRaZ8Tbd22Ws=
 			</data>
 			<key>hash2</key>
 			<data>
-			ytZTj+yh58YuJEDqLJjWvbJ7zBf7vs21EoDTk8wB5os=
+			nAuSq2dJKjst62Yj2wUw3zAazyMFhFgrpyG1AFaJyxU=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -235,44 +235,44 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			0xooE90Z7Y0ORKXkC7q0E/etA00=
+			VCi8O1iYmla1Whs3zFVQHdRi8vE=
 			</data>
 			<key>hash2</key>
 			<data>
-			QSluwD29uFdcT3yY2Pqio5AyTPQZzzUtS2QJwUCo5lo=
+			F/RDuMoL6bP7zrjm+80oKxJox3fCEJPdHKXYxRg6xdc=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			8MWTvuIwLwMq4/7LcLuGjNJBI7c=
+			2atllxW0/vrO1EUG5s9IXWI1uOU=
 			</data>
 			<key>hash2</key>
 			<data>
-			C58KsLXGVCTqQvAUbsbhs1UiV8nyEE5nxsXt2z72h/8=
+			++zJTIrz8UYPSTVO8rwGs97u+Q19D9v2NUOFdY+k/dM=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			0xooE90Z7Y0ORKXkC7q0E/etA00=
+			VCi8O1iYmla1Whs3zFVQHdRi8vE=
 			</data>
 			<key>hash2</key>
 			<data>
-			QSluwD29uFdcT3yY2Pqio5AyTPQZzzUtS2QJwUCo5lo=
+			F/RDuMoL6bP7zrjm+80oKxJox3fCEJPdHKXYxRg6xdc=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			alZUhuNmRzTyXLaH7kN48vQfh/M=
+			/e9fJJo/7E7w4rRKXPjPZRBXGbM=
 			</data>
 			<key>hash2</key>
 			<data>
-			gY3u9r9uySrbtWC4rg7TvFBZfTyzRsIKVlIbZNP+lGE=
+			Mkua8wPFL/KBD8ObAJWYdQGM2JjxepVR7YBKDJ3AXUk=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -290,44 +290,44 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			r5PzEg3qrAmk9nTjI1zWdenIkHo=
+			VyakDG7b/ViBCE83DPF1ozshbVU=
 			</data>
 			<key>hash2</key>
 			<data>
-			TSHQfjGDTsulY374a0PqU9UmUdT+20O9McCGbqqzlxY=
+			9soMrAlIJUPs9olQz0tHTUhnAmwuM/oXC9TkCXRXqbE=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			reCZrrXlLPZ3Fvfy6wJoPLiImQ4=
+			AlULqaEIQOBOtTDGe3kvHpLF+vQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			dS5Pvdwk8zJsYOSzfklVLOBcWlBVQ4MpG/IjNniKA8I=
+			84OiDZenAe7kEao4cs8lHvpzKs1Q3pJp2Sjp9Yjd4Jo=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			r5PzEg3qrAmk9nTjI1zWdenIkHo=
+			VyakDG7b/ViBCE83DPF1ozshbVU=
 			</data>
 			<key>hash2</key>
 			<data>
-			TSHQfjGDTsulY374a0PqU9UmUdT+20O9McCGbqqzlxY=
+			9soMrAlIJUPs9olQz0tHTUhnAmwuM/oXC9TkCXRXqbE=
 			</data>
 		</dict>
 		<key>Modules/MartoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			FHscfMIDEqHNvOn1V48MJLtdxpA=
+			z98zc8LqfhW7Wbm1xz57U4UWu7U=
 			</data>
 			<key>hash2</key>
 			<data>
-			gwljDZQ+RI8cEC3BisIXdbgcWaVW2hv0AIhf1OCuvJQ=
+			MoaM2q15YdLWkNuBaYlqjMZSOzdV2qLf6t690Pn2G3M=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
